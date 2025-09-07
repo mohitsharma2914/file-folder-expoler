@@ -1,0 +1,78 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+.explorer-view {
+  margin-top: 40px;
+  max-width: 400px;
+  border-radius: 4px;
+  background: #515151;
+  padding: 8px;
+  flex: 1;
+}
+
+.wrapper {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.item-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 2px;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+.item-actions {
+  flex-shrink: 0;
+  display: flex;
+  gap: 12px
+}
+.item-actions > button {
+  height: 32px;
+  width: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #848484;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
+.children {
+  padding-left: 16px;
+}
+
+.add-file {
+  display: flex;
+  justify-content: space-between;
+  background: #212020;
+}
+.add-file > input {
+  height: 32px;
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  color: #fff;
+}
+.add-file > .item-actions > button {
+  background: none;
+}
